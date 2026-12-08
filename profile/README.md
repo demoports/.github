@@ -129,6 +129,9 @@ https://kassoulet.github.io/Hyperventilation_by_Byterapers/
 **Inside** by **CNCD**  
 https://kassoulet.github.io/Inside_by_CNCD/
 
+**kkowboy** by **Blasphemy** & **Purple**  
+https://kassoulet.github.io/kkowboy_by_blasphemy/
+
 **Megablast** by **Orange**  
 https://kassoulet.github.io/Megablast_by_Orange/
 
