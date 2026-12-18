@@ -105,8 +105,20 @@ https://gmegidish.github.io/demoports/Toontown_by_Kolor/
 
 ---
 
+**303** by **Acme**  
+https://kassoulet.github.io/303_by_acme/
+
 **73 Million Seconds** by **Pulse**  
 https://kassoulet.github.io/73-Million-Seconds-by-Pulse/
+
+**Ambrozia** by **Pulse**  
+https://kassoulet.github.io/Ambrozia_by_Pulse/
+
+**angeldust2 - the heaven's gate** by **Chrome** & **Astroidea**  
+https://kassoulet.github.io/AngelDust_Phase2_by_Astroidea_and_Chrome/
+
+**Antimoney** by **Three State**  
+https://kassoulet.github.io/Antimoney_by_ThreeState/
 
 **Contrast** by **Oxygene**  
 https://kassoulet.github.io/Contrast_by_Oxygene/
