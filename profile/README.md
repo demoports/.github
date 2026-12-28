@@ -147,8 +147,14 @@ https://kassoulet.github.io/kkowboy_by_blasphemy/
 **Megablast** by **Orange**  
 https://kassoulet.github.io/Megablast_by_Orange/
 
+**Moral Hard Candy** by **Blasphemy**  
+https://kassoulet.github.io/MoralHardCandy_by_Blasphemy/
+
 **Music Disc Player** by **Future Crew**  
 https://kassoulet.github.io/mdp_by_future_crew/
+
+**Plastik** by **Purple**  
+https://kassoulet.github.io/Plastik_by_Purple/
 
 **Progression** by **Necros**  
 https://kassoulet.github.io/Progression_by_Necros/
@@ -179,6 +185,9 @@ https://kassoulet.github.io/Timezone-13-00_by_Eufrosyne/
 
 **Tour** by **Pulse**  
 https://kassoulet.github.io/Tour_by_Pulse/
+
+**Tribes** by **Melon Dezign** & **Pulse**  
+https://kassoulet.github.io/Tribes_by_Pulse/
 
 **X14** by **Orange**  
 https://kassoulet.github.io/x14_by_Orange/
